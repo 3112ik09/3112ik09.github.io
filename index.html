@@ -1,739 +1,132 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <title>Ishant Kukreti — Portfolio</title>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ishant Kukreti | Data Scientist, Computer Vision</title>
+  <meta name="description" content="Ishant Kukreti is a Data Scientist in computer vision at InspektLabs, training, optimizing and shipping production ML models.">
+  <meta name="theme-color" content="#F6EFE4">
+  <script>document.documentElement.classList.add('js')</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Header -->
-  <header class="site-header">
+  <!-- Icons, reused with <use> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6.5 9 6.5 9-6.5"/></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
     <div class="container header-inner">
-      <nav class="nav">
-        <a href="#about" class="nav-link">About</a>
-        <a href="#experience" class="nav-link">Experience</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#contact" class="nav-link">Contact</a>
-        <a href="https://drive.google.com/file/d/11zGQhomWDWyfuORlVX_OJxOugSg8IQ3B/view?usp=sharing" class="btn btn-primary" target="_blank" rel="noopener">Resume ↗</a>
+      <a class="logo" href="#top">Ishant Kukreti</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-label">Menu</span><span class="menu-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#coding">Coding</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-small" href="https://drive.google.com/file/d/11zGQhomWDWyfuORlVX_OJxOugSg8IQ3B/view?usp=sharing" target="_blank" rel="noopener">Resume <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
       </nav>
     </div>
   </header>
 
-  <!-- About / Hero -->
-  <section id="about">
-
-    <!-- Static decorative floats -->
-    <div class="hero-deco" aria-hidden="true">
-      <svg class="deco-sparkle deco-s1" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 0l1.8 6.5L18.5 10l-6.7 3.5L10 20l-1.8-6.5L1.5 10l6.7-3.5z" fill="#ccc" opacity=".7"/></svg>
-      <svg class="deco-sparkle deco-s2" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M8 0l1.4 5.2L15 8l-5.6 2.8L8 16l-1.4-5.2L1 8l5.6-2.8z" fill="#ccc" opacity=".6"/></svg>
-      <svg class="deco-sparkle deco-s3" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg"><path d="M6 0l1 3.9 3.9 2.1-3.9 2.1L6 12l-1-3.9L1 6l3.9-2.1z" fill="#ccc" opacity=".55"/></svg>
-      <svg class="deco-sparkle deco-s4" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><path d="M7 0l1.2 4.5 4.8 2.5-4.8 2.5L7 14l-1.2-4.5L1 7l4.8-2.5z" fill="#ccc" opacity=".45"/></svg>
-      <div class="deco-icon deco-laptop">💻</div>
-      <div class="deco-icon deco-coffee">☕</div>
-    </div>
-
-    <div class="container">
-      <div class="hero-wrap">
-
-        <div class="hero-photo">
-          <img src="images/avatar.png" alt="Ishant Kukreti" class="hero-avatar" loading="eager" />
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow rise">Data Scientist, Computer Vision, at InspektLabs</p>
+          <h1 id="hero-name" class="rise">Ishant <br>Kukreti</h1>
+          <p class="lede rise">I have spent 3+ years training, optimizing and shipping production ML models, with hands-on work across LLM, VLM, speech and vision pipelines.</p>
+          <p class="place rise">Based in Dehradun, India. Working remotely.</p>
+          <div class="hero-actions rise">
+            <a class="btn" href="#work">See my work <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-line" href="https://drive.google.com/file/d/11zGQhomWDWyfuORlVX_OJxOugSg8IQ3B/view?usp=sharing" target="_blank" rel="noopener">Resume <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+          <ul class="socials rise">
+            <li><a href="https://github.com/3112ik09" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+            <li><a href="https://www.linkedin.com/in/ishant-kukreti-8296aa1b1" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+            <li><a href="https://leetcode.com/psycho_ik/" target="_blank" rel="noopener" aria-label="LeetCode"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></a></li>
+            <li><a href="mailto:ishantkukreti2000@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+          </ul>
         </div>
 
-        <!-- Text block -->
-        <div class="hero-content">
-          <p class="hero-greeting">✦ Hey there, welcome!</p>
-          <h1 class="hero-name">
-            <span class="name-prefix">I'm </span><span class="name-accent">Ishant</span>
-          </h1>
-          <p class="hero-bio">
-            A <span class="hl-amber">Data Scientist</span> who specialises in
-            <span class="hl-purple">Computer Vision</span> and builds production-grade
-            <span class="hl-teal">GenAI</span> systems that actually ship.
-            I love turning messy real-world data into things people find useful.
-          </p>
-          <div class="hero-badges">
-            <div class="hero-badge">
-              <svg class="badge-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="2" width="14" height="11" rx="2"/><path d="M5 15h6M8 13v2"/></svg>
-              @ InspektLabs · Remote
-            </div>
-            <div class="hero-badge">
-              <svg class="badge-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="8,1 10.2,5.5 15,6.3 11.5,9.8 12.4,14.5 8,12.2 3.6,14.5 4.5,9.8 1,6.3 5.8,5.5"/></svg>
-              3+ Years Experience
-            </div>
-          </div>
-          <p class="hero-building">
-            Currently building:
-            <a href="https://github.com/3112ik09/Soul-Ai" class="build-link build-teal" target="_blank" rel="noopener">Soul AI</a>
-            — a personalized AI companion connected with MCPs and agents.
-          </p>
-          <div class="hero-cta">
-            <a href="#projects" class="btn btn-hero-primary">View Projects →</a>
-            <a href="#contact" class="btn btn-hero-outline">Let's chat</a>
+        <div class="detect run" id="detect">
+          <p class="detect-label" aria-hidden="true"><span>ishant · data scientist · 0.99</span></p>
+          <div class="detect-frame">
+            <img src="images/avatar.webp" width="880" height="880" alt="Illustrated portrait of Ishant Kukreti in a dark suit" fetchpriority="high">
+            <!-- Points are in the 1254px space of the original avatar -->
+            <svg class="detect-overlay" viewBox="0 0 1254 1254" aria-hidden="true" focusable="false">
+              <g class="bones">
+                <path pathLength="1" d="M385 615 521 550 752 522 915 550"/>
+                <path pathLength="1" d="M521 550 645 628 752 522"/>
+                <path pathLength="1" d="M645 628 578 710 733 688 645 628"/>
+                <path pathLength="1" d="M655 832V905"/>
+                <path pathLength="1" d="M290 925 655 905 1075 965"/>
+              </g>
+              <g class="points">
+                <circle cx="385" cy="615" r="13"/><circle cx="521" cy="550" r="13"/><circle cx="645" cy="628" r="13"/>
+                <circle cx="752" cy="522" r="13"/><circle cx="915" cy="550" r="13"/><circle cx="578" cy="710" r="13"/>
+                <circle cx="733" cy="688" r="13"/><circle cx="655" cy="832" r="13"/><circle cx="655" cy="905" r="13"/>
+                <circle cx="290" cy="925" r="13"/><circle cx="1075" cy="965" r="13"/>
+              </g>
+            </svg>
+            <svg class="detect-corners" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+              <path pathLength="1" d="M1 17V1H17"/><path pathLength="1" d="M83 1H99V17"/>
+              <path pathLength="1" d="M99 83V99H83"/><path pathLength="1" d="M17 99H1V83"/>
+            </svg>
           </div>
         </div>
-
-        <!-- Achievement cards -->
-        <div class="hero-aside">
-          <div class="hero-achievement ha-inspekt">
-            <div class="ach-icon">💼</div>
-            <div>
-              <p class="ach-title">InspektLabs</p>
-              <p class="ach-sub">CV Engineer · Remote</p>
-            </div>
-          </div>
-          <div class="hero-achievement ha-edu">
-            <div class="ach-icon">🎓</div>
-            <div>
-              <p class="ach-title">SGPA 8.5</p>
-              <p class="ach-sub">Graphic Era · B.Tech CS</p>
-            </div>
-          </div>
-          <div class="hero-achievement ha-loc">
-            <div class="ach-icon">📍</div>
-            <div>
-              <p class="ach-title">Dehradun, India</p>
-              <p class="ach-sub">Available Remotely</p>
-            </div>
-          </div>
-        </div>
-
       </div>
-    </div>
-  </section>
 
-  <!-- Experience -->
-  <section id="experience">
-    <div class="container">
-      <p class="section-label">Career</p>
-      <h2 class="section-title">Experience &amp; Education</h2>
-      <div class="exp-list">
+      <div class="container">
+        <ul class="stats rise">
+          <li><strong>95%</strong><span>fewer false positives in the image quality pipeline</span></li>
+          <li><strong>3s to 1.5s</strong><span>average latency for VIN detection</span></li>
+          <li><strong>440+</strong><span>real claims used to validate the LLM pipeline</span></li>
+          <li><strong>1900+</strong><span>LeetCode rating, Knight</span></li>
+        </ul>
+      </div>
+    </section>
 
-        <!-- InspektLabs -->
-        <div class="exp-item">
-          <div class="exp-dot"></div>
-          <div class="exp-content">
-            <div class="exp-header">
-              <div>
-                <h3 class="exp-role">Data Scientist — Computer Vision</h3>
-                <p class="exp-company">InspektLabs · Remote, India</p>
-              </div>
-              <span class="exp-date">Oct 2023 – Present</span>
-            </div>
-            <ul class="exp-bullets">
-              <li>Trained lightweight classifiers (blur, brightness, car type and other quality checks) into a multi-model image quality pipeline, <strong>cutting false positives by 95%</strong> and reducing manual review load on incoming images.</li>
-              <li>Designed a novel 2D vehicle keypoint schema from 3D mesh references and built a semi-automated, model-assisted labeling pipeline that sped up annotation; trained <strong>YOLOv8-Pose</strong> and <strong>RTMPose</strong> to <strong>NME 0.01</strong> across multi-angle views, now powering damage warping and spatial distance estimation in production.</li>
-              <li>Trained a multi-class VIN dashboard detector at <strong>F1 0.95</strong>, cutting average inference latency from <strong>3s to 1.5s</strong>.</li>
-              <li>Trained and deployed a <strong>UNet++</strong> model to production for automated wheel rim scratch detection (<strong>F1 0.86</strong>).</li>
-              <li>Designed a damage-size estimation algorithm that combines keypoints, local feature matching and car-part masks against a reference car of known dimensions to estimate real-world damage size.</li>
-              <li>Built a two-stage <strong>LoFTR</strong>-based warping pipeline that aligns zoomed-in damage crops to the full car image, correctly localizing close-up damage detections.</li>
-              <li>Built a semi-supervised <strong>DINOv2</strong> segmentation pipeline for vehicle damage, improving <strong>F1 by 2%</strong> over the prior approach.</li>
-              <li>Deployed the full model suite on <strong>AWS ECS, ECR and Lambda</strong> with Docker, and shipped quantized <strong>ONNX</strong> and <strong>TensorFlow.js</strong> models for real-time inference on web and edge devices.</li>
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <h2 id="work-title">Selected work</h2>
+
+        <article class="card card-wide">
+          <a class="card-media" href="https://knowmyindia-eight.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="images/know-my-india.webp" width="1200" height="750" alt="" loading="lazy">
+          </a>
+          <div class="card-body">
+            <p class="card-date">Dec 2026</p>
+            <h3>Know My India</h3>
+            <p>A playful voice app for exploring India's monuments, dances and music with a guide who speaks your language.</p>
+            <p class="highlight"><strong>11 languages.</strong> Built for the Sarvam Year-End Hackathon.</p>
+            <ul class="chips" aria-label="Built with">
+              <li>Next.js</li><li>TypeScript</li><li>Sarvam 105B</li><li>Saaras v4</li><li>Bulbul v4</li>
             </ul>
-            <div class="exp-tags">
-              <span class="tech">PyTorch</span>
-              <span class="tech">YOLOv8-Pose</span>
-              <span class="tech">RTMPose</span>
-              <span class="tech">UNet++</span>
-              <span class="tech">DINOv2</span>
-              <span class="tech">LoFTR</span>
-              <span class="tech">ONNX</span>
-              <span class="tech">AWS</span>
-              <span class="tech">Docker</span>
-              <span class="tech">OpenCV</span>
+            <div class="card-links">
+              <a class="btn btn-small" href="https://knowmyindia-eight.vercel.app" target="_blank" rel="noopener" aria-label="Know My India, live app">Live app <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+              <a class="text-link" href="https://youtu.be/MbWN-Vqxp8o" target="_blank" rel="noopener" aria-label="Know My India, video"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Video</a>
+              <a class="text-link" href="https://github.com/3112ik09/knowmyindia" target="_blank" rel="noopener" aria-label="Know My India, code"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Code</a>
             </div>
           </div>
-        </div>
-
-        <!-- Education -->
-        <div class="exp-item edu-item">
-          <div class="exp-dot"></div>
-          <div class="exp-content">
-            <div class="exp-header">
-              <div>
-                <h3 class="exp-role">B.Tech — Computer Science (ML Specialization)</h3>
-                <p class="exp-company">Graphic Era Hill University · Dehradun, India</p>
-              </div>
-              <span class="exp-date exp-date-edu">Jun 2019 – Jun 2023</span>
-            </div>
-            <p class="exp-edu-note">SGPA 8.5 / 10</p>
-          </div>
-        </div>
-
+        </article>
       </div>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section id="projects">
-    <div class="container">
-      <p class="section-label">Work</p>
-      <h2 class="section-title">Projects</h2>
-      <p class="section-sub">16 projects spanning AI, ML, computer vision, and mobile apps</p>
-
-      <div class="projects-grid">
-
-        <!-- Person Fall Detection -->
-        <div class="card" data-youtube="c5BJxNGyR34">
-          <div class="card-media">
-            <img src="https://i.ytimg.com/vi/c5BJxNGyR34/maxresdefault.jpg" alt="Person Fall Detection demo" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/c5BJxNGyR34/hqdefault.jpg';" />
-            <span class="play-badge" aria-hidden="true">&#9654;</span>
-          </div>
-          <div class="card-body">
-            <p class="card-date">Nov 2026</p>
-            <h3 class="card-title">Person Fall Detection</h3>
-            <p class="card-desc">Detects when a person falls in a video and tells real falls apart from walking, sitting, bending and crouching. YOLO pose skeletons feed a Transformer that scores fall motion, then three ground-contact signals confirm it &mdash; with a live Streamlit dashboard and per-run performance reports.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">YOLO Pose</span>
-                <span class="tech">Transformer</span>
-                <span class="tech">PyTorch</span>
-                <span class="tech">Streamlit</span>
-                <span class="tech">OpenCV</span>
-              </div>
-              <a href="https://github.com/3112ik09/pose-fall-detector" class="btn btn-outline" target="_blank" rel="noopener">GitHub &#8599;</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- IPL Stats Dashboard -->
-        <div class="card">
-          <div class="card-media">
-            <img src="images/IPL_project.gif" alt="IPL Stats Dashboard" loading="lazy" />
-          </div>
-          <div class="card-body">
-            <p class="card-date">Apr 2026</p>
-            <h3 class="card-title">IPL Stats Dashboard</h3>
-            <p class="card-desc">AI-powered cricket analytics platform for IPL 2026. Ask questions about player and team stats conversationally, compare head-to-head matchups, and get pre-match score predictions.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">Claude AI</span>
-                <span class="tech">LangGraph</span>
-                <span class="tech">Streamlit</span>
-                <span class="tech">Plotly</span>
-              </div>
-              <a href="https://github.com/3112ik09/ipl_stats_dashboard" class="btn btn-outline" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Urban Forest Intelligence -->
-        <div class="card">
-          <div class="card-media">
-            <video muted loop playsinline preload="none" style="width:100%;height:100%;object-fit:cover;">
-              <source src="images/Urban-forest-comp.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="card-body">
-            <p class="card-date">May 2026</p>
-            <h3 class="card-title">Urban Forest Intelligence</h3>
-            <p class="card-desc">AI-powered urban greening platform that identifies, ranks, and plans tree-planting zones across any city using satellite imagery, geospatial analysis, and a multi-agent Gemma 4 pipeline.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">Next.js</span>
-                <span class="tech">TypeScript</span>
-                <span class="tech">Google Earth Engine</span>
-                <span class="tech">Gemma 4</span>
-                <span class="tech">Leaflet</span>
-              </div>
-              <a href="https://github.com/3112ik09/Urban-Forest-Intelligence" class="btn btn-outline" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Soul-Ai -->
-        <div class="card">
-          <div class="card-media">
-            <video muted loop playsinline preload="none" style="width:100%;height:100%;object-fit:cover;">
-              <source src="images/Soul-AI video.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="card-body">
-            <p class="card-date">Dec 2024</p>
-            <h3 class="card-title">Soul-Ai</h3>
-            <p class="card-desc">Fully local macOS voice assistant for Apple Silicon — no cloud required. Wake-word detection, speech-to-text, LLM reasoning, and TTS output on a Live2D dashboard.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">MLX-LM</span>
-                <span class="tech">Whisper</span>
-                <span class="tech">Mistral-7B</span>
-                <span class="tech">Live2D</span>
-              </div>
-              <a href="https://github.com/3112ik09/Soul-Ai" class="btn btn-outline" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- CloneVoice -->
-        <div class="card">
-          <div class="card-media">
-            <div class="card-banner b-orange">🔊</div>
-          </div>
-          <div class="card-body">
-            <p class="card-date">Jan 2024</p>
-            <h3 class="card-title">CloneVoice</h3>
-            <p class="card-desc">Cross-language voice cloning — converts speech to a target language while preserving the original speaker's voice. Uses Bark AI for synthesis and RVC for voice cloning.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">Bark AI</span>
-                <span class="tech">Coqui TTS</span>
-                <span class="tech">RVC</span>
-                <span class="tech">Whisper</span>
-              </div>
-              <a href="https://github.com/3112ik09/CloneVoice" class="btn btn-outline" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- ImageInHand -->
-        <div class="card">
-          <div class="card-media">
-            <img src="images/Imageinhand.gif" alt="ImageInHand" loading="lazy" />
-          </div>
-          <div class="card-body">
-            <p class="card-date">Sep 2023</p>
-            <h3 class="card-title">ImageInHand</h3>
-            <p class="card-desc">Select an image, segment it, and place the segmented object into a real-time overlay of your hand's position using computer vision.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">Python</span>
-                <span class="tech">OpenCV</span>
-                <span class="tech">Segmentation</span>
-              </div>
-              <a href="https://youtu.be/I63XcEc699k?si=KGqyw8-RrIf3OoHp" class="btn btn-outline" target="_blank" rel="noopener">Video ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Summarizer -->
-        <div class="card">
-          <div class="card-media">
-            <img src="images/sum.png" alt="Summarizer" loading="lazy" />
-          </div>
-          <div class="card-body">
-            <p class="card-date">Sep 2023</p>
-            <h3 class="card-title">Summarizer</h3>
-            <p class="card-desc">Get key points from a PDF or YouTube video translated into your native language, powered by GPT-3.5.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">GPT-3.5</span>
-                <span class="tech">Python</span>
-                <span class="tech">NLP</span>
-              </div>
-              <a href="https://github.com/3112ik09/Summarizer" class="btn btn-outline" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- LipSync -->
-        <div class="card">
-          <div class="card-media">
-            <img src="images/wav2lip.jpg" alt="LipSync" loading="lazy" />
-          </div>
-          <div class="card-body">
-            <p class="card-date">Sep 2023</p>
-            <h3 class="card-title">LipSync</h3>
-            <p class="card-desc">Synchronize lip movements with any audio track using Wav2Lip, with GAN-based post-processing to improve video quality.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">Wav2Lip</span>
-                <span class="tech">GAN</span>
-                <span class="tech">Python</span>
-              </div>
-              <a href="https://github.com/3112ik09/MakeSync" class="btn btn-outline" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- WebPagesAnalyzer -->
-        <div class="card">
-          <div class="card-media">
-            <img src="images/output.png" alt="WebPagesAnalyzer" loading="lazy" />
-          </div>
-          <div class="card-body">
-            <p class="card-date">Feb 2023</p>
-            <h3 class="card-title">WebPagesAnalyzer</h3>
-            <p class="card-desc">Web scraping tool that extracts data from websites and runs NLP analysis using NLTK and Python.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">Python</span>
-                <span class="tech">NLTK</span>
-                <span class="tech">Web Scraping</span>
-              </div>
-              <a href="https://github.com/3112ik09/WebScrap" class="btn btn-outline" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Vehicle Speed Detection -->
-        <div class="card">
-          <div class="card-media">
-            <img src="images/runF.gif" alt="Vehicle Speed Detection" loading="lazy" />
-          </div>
-          <div class="card-body">
-            <p class="card-date">Nov 2022</p>
-            <h3 class="card-title">Vehicle Speed Detection</h3>
-            <p class="card-desc">Estimates vehicle speed from video and stores number plate and vehicle metadata from the footage.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">Python</span>
-                <span class="tech">OpenCV</span>
-                <span class="tech">YOLO</span>
-              </div>
-              <a href="https://github.com/3112ik09/SpeedApp" class="btn btn-outline" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Disease Prediction App -->
-        <div class="card">
-          <div class="card-media">
-            <img src="images/docF.gif" alt="Disease Prediction App" loading="lazy" />
-          </div>
-          <div class="card-body">
-            <p class="card-date">Jan 2022</p>
-            <h3 class="card-title">Disease Prediction App</h3>
-            <p class="card-desc">Recommends medical tests for 42 diseases based on symptoms selected by the user, using a trained classification model.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">Python</span>
-                <span class="tech">ML</span>
-                <span class="tech">Healthcare</span>
-              </div>
-              <a href="https://github.com/3112ik09/MyDocApp" class="btn btn-outline" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- InstaZon -->
-        <div class="card">
-          <div class="card-media">
-            <img src="images/izcc.gif" alt="InstaZon" loading="lazy" />
-          </div>
-          <div class="card-body">
-            <p class="card-date">Sep 2021</p>
-            <h3 class="card-title">InstaZon</h3>
-            <p class="card-desc">Platform for influencers to showcase new trends and link their recommended products to followers.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">Python</span>
-                <span class="tech">Web App</span>
-              </div>
-              <a href="https://github.com/3112ik09/Instazon" class="btn btn-outline" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Video-Surveillance -->
-        <div class="card">
-          <div class="card-media">
-            <img src="images/knf.png" alt="Video-Surveillance App" loading="lazy" />
-          </div>
-          <div class="card-body">
-            <p class="card-date">Jun 2021</p>
-            <h3 class="card-title">Video-Surveillance App</h3>
-            <p class="card-desc">Monitors live or stored video to detect suspicious activity using computer vision techniques.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">Python</span>
-                <span class="tech">OpenCV</span>
-                <span class="tech">CV</span>
-              </div>
-              <a href="https://github.com/3112ik09/video_surveillance" class="btn btn-outline" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Covid19-Live -->
-        <div class="card">
-          <div class="card-media">
-            <img src="images/Capp.png" alt="Covid19-Live" loading="lazy" />
-          </div>
-          <div class="card-body">
-            <p class="card-date">Jan 2021</p>
-            <h3 class="card-title">Covid19-Live</h3>
-            <p class="card-desc">Flutter mobile app that scrapes and displays live Covid-19 statistics including cases and deaths by region.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">Flutter</span>
-                <span class="tech">Dart</span>
-                <span class="tech">Web Scraping</span>
-              </div>
-              <a href="https://github.com/3112ik09/covid_app" class="btn btn-outline" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Auto Sub -->
-        <div class="card">
-          <div class="card-media">
-            <img src="images/ikt1.gif" alt="Auto Sub" loading="lazy" />
-          </div>
-          <div class="card-body">
-            <p class="card-date">Dec 2020</p>
-            <h3 class="card-title">Auto Sub</h3>
-            <p class="card-desc">Google Translate-inspired app with speech-to-text support across multiple languages.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">Python</span>
-                <span class="tech">Speech-to-Text</span>
-                <span class="tech">NLP</span>
-              </div>
-              <a href="https://github.com/3112ik09/AutoSub" class="btn btn-outline" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Emotion Bot -->
-        <div class="card">
-          <div class="card-media">
-            <img src="images/testbot.png" alt="Emotion Bot" loading="lazy" />
-          </div>
-          <div class="card-body">
-            <p class="card-date">Oct 2020</p>
-            <h3 class="card-title">Emotion Bot</h3>
-            <p class="card-desc">Telegram bot that detects 4 facial emotions from user-submitted images using a deep learning model.</p>
-            <div class="card-footer">
-              <div class="tech-list">
-                <span class="tech">Python</span>
-                <span class="tech">Deep Learning</span>
-                <span class="tech">Telegram API</span>
-              </div>
-              <a href="https://github.com/3112ik09/Emotion_detector_bot" class="btn btn-outline" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <footer id="contact">
-    <div class="container">
-      <h2 class="contact-heading">Let's Connect</h2>
-      <p class="contact-sub">Open to new opportunities, collaborations, and interesting conversations.</p>
-      <div class="contact-items">
-        <a href="mailto:ishantkukreti2000@gmail.com" class="contact-item">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-            <polyline points="22,6 12,13 2,6"/>
-          </svg>
-          ishantkukreti2000@gmail.com
-        </a>
-        <a href="https://www.linkedin.com/in/ishant-kukreti-8296aa1b1/" class="contact-item" target="_blank" rel="noopener">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-            <rect x="2" y="9" width="4" height="12"/>
-            <circle cx="4" cy="4" r="2"/>
-          </svg>
-          LinkedIn
-        </a>
-        <a href="https://github.com/3112ik09" class="contact-item" target="_blank" rel="noopener">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-          </svg>
-          GitHub
-        </a>
-      </div>
-      <p class="footer-bottom">© 2026 Ishant Kukreti</p>
-    </div>
-  </footer>
-
-  <!-- Lofi Player -->
-  <div class="lofi-widget">
-    <div class="lofi-popup" id="lofi-popup">
-      <div class="lofi-popup-header">
-        <span>🎵 Lofi Beats</span>
-        <button class="lofi-close" id="lofi-close" aria-label="Close player">✕</button>
-      </div>
-      <iframe id="lofi-frame" width="280" height="157" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-    </div>
-    <button class="lofi-btn" id="lofi-btn" aria-label="Toggle lofi music" title="Lofi Beats">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-        <path d="M9 18V5l12-2v13M9 18c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-2c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z"/>
-      </svg>
-    </button>
-  </div>
-
-  <!-- Project Modal -->
-  <div id="project-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-panel">
-      <button class="modal-close" id="modal-close" aria-label="Close">✕</button>
-      <div class="modal-media" id="modal-media"></div>
-      <div class="modal-body">
-        <p class="card-date" id="modal-date"></p>
-        <h2 class="modal-title" id="modal-title"></h2>
-        <div class="modal-stats" id="modal-stats"></div>
-        <p class="modal-section-label">About This Project</p>
-        <p class="modal-desc" id="modal-desc"></p>
-        <p class="modal-section-label">Tech Stack</p>
-        <div class="tech-list" id="modal-tech"></div>
-        <div class="modal-actions" id="modal-actions"></div>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    (function () {
-      // ── Helpers ──
-      function timeAgo(dateStr) {
-        var diff = (Date.now() - new Date(dateStr)) / 1000;
-        if (diff < 3600)    return Math.floor(diff / 60) + 'm ago';
-        if (diff < 86400)   return Math.floor(diff / 3600) + 'h ago';
-        if (diff < 2592000) return Math.floor(diff / 86400) + 'd ago';
-        if (diff < 31536000) return Math.floor(diff / 2592000) + 'mo ago';
-        return Math.floor(diff / 31536000) + 'y ago';
-      }
-
-      // ── Modal ──
-      var overlay  = document.getElementById('project-modal');
-      var closeBtn = document.getElementById('modal-close');
-
-      function openModal(card) {
-        var media  = card.querySelector('.card-media');
-        var title  = card.querySelector('.card-title').textContent;
-        var date   = card.querySelector('.card-date').textContent;
-        var desc   = card.querySelector('.card-desc').textContent;
-        var techs  = card.querySelectorAll('.tech');
-        var link   = card.querySelector('.btn.btn-outline');
-
-        var mediaEl = document.getElementById('modal-media');
-        var ytId = card.getAttribute('data-youtube');
-        if (ytId) {
-          mediaEl.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + ytId +
-            '?autoplay=1&rel=0&modestbranding=1" title="Project demo video" frameborder="0" ' +
-            'allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
-        } else {
-          mediaEl.innerHTML = media.innerHTML;
-        }
-        var modalVid = document.querySelector('#modal-media video');
-        if (modalVid) { modalVid.muted = true; modalVid.play(); }
-        document.getElementById('modal-title').textContent = title;
-        document.getElementById('modal-date').textContent = date;
-        document.getElementById('modal-desc').textContent = desc;
-
-        var techContainer = document.getElementById('modal-tech');
-        techContainer.innerHTML = '';
-        techs.forEach(function (t) {
-          var span = document.createElement('span');
-          span.className = 'tech';
-          span.textContent = t.textContent;
-          techContainer.appendChild(span);
-        });
-
-        var actions = document.getElementById('modal-actions');
-        actions.innerHTML = '';
-        if (link) {
-          var a = document.createElement('a');
-          a.href = link.href;
-          a.target = '_blank';
-          a.rel = 'noopener';
-          a.className = 'btn btn-primary';
-          a.textContent = link.textContent.trim();
-          actions.appendChild(a);
-        }
-
-        // GitHub stats fetch
-        var statsEl = document.getElementById('modal-stats');
-        statsEl.innerHTML = '<span class="modal-stat modal-stat-loading">fetching stats…</span>';
-
-        if (link && link.href.includes('github.com/')) {
-          var m = link.href.match(/github\.com\/([^/]+)\/([^/?#]+)/);
-          if (m) {
-            fetch('https://api.github.com/repos/' + m[1] + '/' + m[2])
-              .then(function (r) { return r.json(); })
-              .then(function (d) {
-                if (d.id) {
-                  var html = '<span class="modal-stat">⭐ ' + d.stargazers_count + ' stars</span>';
-                  if (d.forks_count)  html += '<span class="modal-stat">🍴 ' + d.forks_count + ' forks</span>';
-                  if (d.language)     html += '<span class="modal-stat">💻 ' + d.language + '</span>';
-                  if (d.pushed_at)    html += '<span class="modal-stat">🕐 ' + timeAgo(d.pushed_at) + '</span>';
-                  statsEl.innerHTML = html;
-                } else {
-                  statsEl.innerHTML = '';
-                }
-              })
-              .catch(function () { statsEl.innerHTML = ''; });
-          } else {
-            statsEl.innerHTML = '';
-          }
-        } else {
-          statsEl.innerHTML = '';
-        }
-
-        overlay.classList.add('is-open');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeModal() {
-        overlay.classList.remove('is-open');
-        document.body.style.overflow = '';
-        var mm = document.getElementById('modal-media');
-        if (mm && mm.querySelector('iframe')) mm.innerHTML = '';
-      }
-
-      document.querySelectorAll('.card').forEach(function (card) {
-        card.addEventListener('click', function (e) {
-          if (e.target.closest('.btn')) return;
-          openModal(card);
-        });
-      });
-
-      closeBtn.addEventListener('click', closeModal);
-      overlay.addEventListener('click', function (e) {
-        if (e.target === overlay) closeModal();
-      });
-      document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape') closeModal();
-      });
-
-      // ── Lazy-play card videos ──
-      var cardVideos = document.querySelectorAll('.card-media video');
-      if ('IntersectionObserver' in window && cardVideos.length) {
-        var vidObs = new IntersectionObserver(function(entries) {
-          entries.forEach(function(e) {
-            if (e.isIntersecting) { e.target.play(); vidObs.unobserve(e.target); }
-          });
-        }, { rootMargin: '100px' });
-        cardVideos.forEach(function(v) { vidObs.observe(v); });
-      }
-
-      // ── Lofi Player ──
-      var lofiBtn   = document.getElementById('lofi-btn');
-      var lofiPopup = document.getElementById('lofi-popup');
-      var lofiFrame = document.getElementById('lofi-frame');
-      var lofiClose = document.getElementById('lofi-close');
-      var lofiOpen  = false;
-      var LOFI_SRC  = 'https://www.youtube-nocookie.com/embed/jfKfPfyJRdk?autoplay=1&controls=1';
-
-      lofiBtn.addEventListener('click', function () {
-        if (!lofiOpen) {
-          lofiFrame.src = LOFI_SRC;
-          lofiPopup.classList.add('is-open');
-          lofiBtn.classList.add('is-playing');
-          lofiOpen = true;
-        } else {
-          lofiFrame.src = '';
-          lofiPopup.classList.remove('is-open');
-          lofiBtn.classList.remove('is-playing');
-          lofiOpen = false;
-        }
-      });
-
-      lofiClose.addEventListener('click', function (e) {
-        e.stopPropagation();
-        lofiFrame.src = '';
-        lofiPopup.classList.remove('is-open');
-        lofiBtn.classList.remove('is-playing');
-        lofiOpen = false;
-      });
-    })();
-  </script>
-
+    </section>
+  </main>
 </body>
 </html>
